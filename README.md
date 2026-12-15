@@ -182,8 +182,8 @@ poetry run pytest
 80 offline tests cover mark/time parsing (including the HH:MM:SS branch and a
 `seconds_to_str` round trip), the wind and dedup rules, the robust anomaly
 detector, the forecast horizon, and the toplist HTML parser against fixture
-markup. No test touches the network. GitHub Actions runs them on Python 3.11, 3.12
-and 3.13, and a second job executes every notebook top to bottom against the
+markup. No test touches the network. GitHub Actions runs them on every pull request on
+Python 3.11, 3.12 and 3.13, and a second job executes every notebook top to bottom against the
 committed data, so a notebook that cannot run in order fails the build
 (`.github/workflows/ci.yml`).
 
